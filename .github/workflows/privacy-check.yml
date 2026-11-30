@@ -1,9 +1,9 @@
 name: Privacy page checks
 
+# Testes de rotina devem ser executados fora do GitHub Actions (AGENTS.md).
+# Execucao manual reservada a excecoes explicitamente autorizadas.
 on:
-  pull_request:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
